@@ -1,3 +1,7 @@
-Welcome to the PractiVuln wiki!
+# Welcome to the PractiVuln wiki!
 
-learn about PractiVuln and read some Vuln Wiki
+Learn how to Exploiting Vulnerability, this Wiki will give you information about Software Vulnerability and learn to exploit it then fix it, look at the right sidebar for quick travel.
+
+### Highlighted PractiVuln Course
+
+* Cross Site Scripting (CWE 79)
