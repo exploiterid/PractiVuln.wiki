@@ -1,1 +1,1 @@
-© 2019 Exploiter ID, All Right Reserved.
+© Copyright 2019 Exploiter ID, All Right Reserved.
